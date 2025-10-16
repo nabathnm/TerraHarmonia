@@ -1,0 +1,257 @@
+:root {
+	--primary-green: #276221;
+	--light-green: #6ba777;
+	--dark-green: #2d5233;
+	--accent-orange: #ff8c00;
+	--accent-yellow: #e6c309;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+	line-height: 1.6;
+	color: #333;
+}
+
+/* Navigation */
+.navbar {
+	background-color: white !important;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+	color: var(--primary-green) !important;
+	font-weight: bold;
+	font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+	color: var(--primary-green) !important;
+	font-weight: 500;
+	margin: 0 15px;
+	transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+	color: var(--accent-orange) !important;
+}
+.nav-item a {
+	font-weight: bold !important;
+}
+/* Hero Section */
+.hero-section {
+	background: url("../img/hero-tentang.png") no-repeat center center;
+	background-size: cover;
+	height: 600px;
+	display: flex;
+	align-items: center;
+	color: white;
+	position: relative;
+	overflow: hidden;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.hero-content {
+	z-index: 2;
+	text-align: center;
+}
+
+.hero-section h1 {
+	font-size: 4rem;
+	font-weight: bold;
+	margin-bottom: 1rem;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-section p {
+	color: #ffffff !important;
+	font-size: 1.3rem;
+	font-style: italic;
+}
+/* Tentang */
+.image-tentang img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+.about-title {
+	color: var(--primary-green);
+	font-size: 2.5rem;
+	font-weight: bold;
+	text-align: center;
+	margin-bottom: 5px;
+	
+}
+
+.title-divider {
+    position: relative;
+    opacity: 50%;
+    border-radius: 5px;
+    height: 5px;
+    width: 30%;
+    background-color: var(--primary-green);
+    margin: 5px auto 5px auto;
+}
+
+.divider {
+	width: 400px;
+	height: 4px;
+	background: var(--primary-green);
+	border: none;
+	margin: 20px auto 0px auto;
+	border-radius: 2px;
+	top: -5px;
+}
+/* Card Styles */
+.card-about {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    height: 100%;
+    border: none;
+}
+
+.card-title h3, h4 {
+    color: var(--primary-green) !important;
+}
+
+.card-about:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-about .card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card-about .card-body {
+    padding: 30px;
+}
+
+.card-about h2,
+.card-about h3,
+.card-about h4,
+.card-about h5 {
+    color: var(--primary-green);
+}
+
+.card-body h3 {
+    font-weight: bold;
+    font-size: 1.8rem;
+    color: var(--primary-green);
+}
+
+.card-body p {
+    color: black;
+}
+
+.text-justify {
+    text-align: justify;
+}
+.title h2 {
+	color: var(--primary-green);
+	font-size: 2.5rem;
+	font-weight: bold;
+	text-align: center;
+}
+.title p {
+    font-size: 1.2rem;
+    color: var(--primary-green);
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* About Section */
+
+.achievement-box {
+    background-color: rgba(107, 167, 119, 0.1);
+    border-left: 4px solid var(--primary-green);
+}
+
+.section-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Icon Boxes */
+.icon-box {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.value-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+/* Team Section */
+.team-card {
+    transition: transform 0.3s ease;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+}
+
+.team-card img {
+    height: 300px;
+    object-fit: cover;
+}
+
+.social-links a {
+    color: var(--primary-green);
+    margin: 0 5px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--accent-orange);
+}
+
+/* footer */
+.footer {
+	background-color: var(--primary-green);
+	color: white;
+	padding: 40px 0;
+	text-align: center;
+}
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        height: 400px;
+    }
+    
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .section-text {
+        font-size: 1rem;
+    }
+    
+    .team-card img {
+        height: 200px;
+    }
+}

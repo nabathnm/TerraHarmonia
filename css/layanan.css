@@ -1,0 +1,256 @@
+:root {
+  --primary-green: #276220;
+  --light-green: #46913C;
+  --dark-green: #276220;
+  --accent-orange: #ff8c00;
+  --accent-yellow: #e6c309;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navigation */
+.navbar {
+	background-color: white !important;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+	color: var(--primary-green) !important;
+	font-weight: bold;
+	font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+	color: var(--primary-green) !important;
+	font-weight: 500;
+	margin: 0 15px;
+	transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+	color: var(--accent-orange) !important;
+}
+.nav-item a {
+	font-weight: bold !important;
+}
+
+/* Hero Section */
+.hero-section {
+  background: url("../img/hero-layanan.png") no-repeat center center;
+  background-size: cover;
+  height: 600px;
+  display: flex;
+  align-items: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.hero-content {
+  z-index: 2;
+  text-align: center;
+}
+
+.hero-section h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-section p {
+  font-size: 1.3rem;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+/* layanan */
+.title h2 {
+	color: var(--primary-green);
+	font-size: 2.5rem;
+	font-weight: bold;
+	text-align: center;
+}
+.title p {
+    font-size: 1.2rem;
+    color: var(--primary-green);
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.section-title {
+  color: var(--primary-green);
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  line-height: 1.2;
+}
+
+.section-text {
+  color: #666;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: justify;
+  margin-bottom: 30px;
+}
+
+.terra-logo {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 200px;
+  height: 200px;
+  background: var(--primary-green);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  box-shadow: 0 10px 30px rgba(74, 124, 89, 0.3);
+}
+
+
+/* LAYANAN */
+.title-divider {
+    position: relative;
+    opacity: 50%;
+    border-radius: 5px;
+    height: 5px;
+    width: 25%;
+    background-color: var(--primary-green);
+    margin: 5px auto 5px auto; /* auto left & right centers horizontally */
+}
+.services-section {
+  background: #fff;
+  position: relative;
+}
+
+.service-card {
+  background: var(--light-green);
+  border-radius: 20px;
+  padding: 2.5rem;
+  text-align: center;
+  color: rgb(3, 53, 42);
+  margin-bottom: 2rem;
+  transition: all 0.4s ease;
+  box-shadow: 0 5px 10px rgba(74, 124, 89, 0.3);
+  height: 100%;
+  width: 400px;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 5px 10px rgba(74, 124, 89, 0.3);
+}
+
+.service-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+  position: relative;
+  z-index: 2;
+}
+
+.service-title {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 2;
+}
+
+.service-description {
+  color: white;
+  font-size: 1rem;
+  line-height: 1.6;
+  position: relative;
+  z-index: 2;
+}
+
+.divider {
+  color: white;
+  width: 100%;
+  height: 2px;
+  background: white;
+  margin: 5px auto;
+}
+/* CTA */
+.cta-button a{
+	background-color: var(--accent-orange);
+	color: white;
+	transition: background-color 0.3s ease;
+}
+
+.cta-button a:hover {
+	background-color: rgb(194, 104, 0);
+	color: white;
+}
+/* About Section */
+.cta-section {
+  background-color: var(--primary-green);
+}
+
+/* Footer Section */
+.footer {
+  background-color: var(--primary-green);
+  color: white;
+  padding: 40px 0;
+  text-align: center;
+}
+
+@media (max-width: 968px) {
+  .terra-logo {
+    position: static;
+    transform: none;
+    margin: 30px auto 0;
+    width: 150px;
+    height: 150px;
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-section {
+    height: 50vh;
+  }
+
+  .section-title,
+  .news-title {
+    font-size: 2rem;
+  }
+
+  .news-card {
+    width: 280px;
+    flex: 0 0 280px;
+  }
+
+  .news-title-card {
+    font-size: 20px;
+  }
+
+  .carousel-nav {
+    display: none;
+  }
+
+  .news-carousel {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .news-carousel::-webkit-scrollbar {
+    display: none;
+  }
+}

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terra Harmonia - Energi Bersih untuk Masa Depan</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="img/terra.png" alt="Logo Terra Harmonia" width="35" height="auto" class="me-2">
+                <span class="fw-bold">Terra Harmonia</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="beritaedukasi.html">Berita dan Edukasi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="layanan.html">Layanan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="marketplace.html">Marketplace</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="kontak.html">Kontak</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tentang.html">Tentang Kami</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="hero-content">
+                        <h1>Terra Harmonia</h1>
+                        <p>Energi Bersih untuk Masa Depan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="pb-5 pt-3 bg-light">
+        <div class="container">
+            <div class="text-center title mb-5">
+                <h2 class="about-title">Siapa Kami</h2>
+                <div class="title-divider"></div>
+                <p class="lead">Perusahaan Energi Surya Profesional</p>
+            </div>
+            <div class="card-about border-0">
+                <div class="card-body text-justify">
+                    <h3>Terra Harmonia</h3>
+                    <p class="section-text">
+                        adalah perusahaan energi surya profesional, andal, dan terpercaya dengan produk resmi dan kualitas terjamin yang berdiri sejak 2016 di Sidoarjo, Jawa Timur. Sebagai pelopor dalam industri energi terbarukan, kami berkomitmen untuk menyediakan solusi energi yang berkelanjutan dan efisien. Kami mengkususkan pada energi terbarukan.
+                    </p>
+                    <p class="section-text">
+                        Kami berkomitmen dalam mendukung penerapan energi terbarukan berbasis tenaga surya di Indonesia dengan menyediakan produk tenaga surya yang berkualitas tinggi dan ramah lingkungan dengan harga terjangkau. Kami percaya bahwa energi surya adalah masa depan yang bersih dan berkelanjutan, dan kami berusaha untuk membuatnya dapat diakses oleh semua orang.
+                    </p>
+                    <p class="section-text">
+                        Sejak 2016, Terra Harmonia telah dipercaya untuk melakukan pemasangan panel surya oleh masyarakat Indonesia, khususnya Jawa Timur. Hingga kini, kami telah melakukan pemasangan lebih dari 5.000 panel surya di seluruh Indonesia.
+                    </p>
+                    <div class="achievement-box p-4 rounded mt-4">
+                        <div class="row text-center">
+                            <div class="col-md-4 mb-3 mb-md-0">
+                                <h3 class="fw-bold">5.000+</h3>
+                                <p class="mb-0">Proyek</p>
+                            </div>
+                            <div class="col-md-4 mb-3 mb-md-0">
+                                <h3 class="fw-bold">10+</h3>
+                                <p class="mb-0">Tahun</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h3 class="fw-bold">100%</h3>
+                                <p class="mb-0">Kepuasan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Carousel Section -->
+    <section class="news-section bg-light">
+        <div class="container">
+            <div class="section-header text-center title mb-5">
+                <h2 class="about-title">Berita dan Edukasi</h2>
+                <div class="title-divider"></div>
+                <p class="lead">Temukan informasi terbaru seputar energi terbarukan dan teknologi hijau.</p>
+            </div>
+            <div class="carousel-container">
+                <button class="carousel-nav carousel-prev" onclick="slideNews(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="news-carousel" id="newsCarousel">
+                    <div class="news-card">
+                        <div class="news-image-1"></div>
+                        <div class="news-content">
+                            <div class="news-date">27 Januari 2025</div>
+                            <h3 class="news-card-title">Teknologi Hijau Terbaru</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan berkelanjutan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-image-2"></div>
+                        <div class="news-content">
+                            <div class="news-date">26 Januari 2025</div>
+                            <h3 class="news-card-title">Program Energi Bersih</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan berkelanjutan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-image-3"></div>
+                        <div class="news-content">
+                            <div class="news-date">25 Januari 2025</div>
+                            <h3 class="news-card-title">Inovasi Panel Surya</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan berkelanjutan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-image-4"></div>
+                        <div class="news-content">
+                            <div class="news-date">24 Januari 2025</div>
+                            <h3 class="news-card-title">Energi Angin Indonesia</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan berkelanjutan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-image-1"></div>
+                        <div class="news-content">
+                            <div class="news-date">23 Januari 2025</div>
+                            <h3 class="news-card-title">Smart Grid System</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan berkelanjutan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-image-2"></div>
+                        <div class="news-content">
+                            <div class="news-date">22 Januari 2025</div>
+                            <h3 class="news-card-title">Bioenergi Berkelanjutan</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan berkelanjutan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-nav carousel-next" onclick="slideNews(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+<!-- Special Offers -->
+		<section class="py-5 bg-light">
+			<div class="container">
+				<div class="section-header text-center title mb-5">
+                <h2 class="about-title">Marketplace</h2>
+                <div class="title-divider"></div>
+                <p class="lead">Temukan produk energi terbarukan terbaik untuk kebutuhan Anda.</p>
+            </div>
+				<div class="row g-4">
+					<div class="col-md-4">
+						<div class="card-produk border-0">
+							<div class="badge bg-danger position-absolute m-2">
+								<h6>PROMO 50%</h6>
+							</div>
+							<div class="card-body">
+								<img src="img/artikel-1.jpeg" class="card-img-top" alt="Turbin Angin"/>
+								<div class="divider"></div>
+								<h5>Turbin Angin</h5>
+								<p>Produk panel surya dengan kualitas terbaik bagus bisa tahan 20 tahun lamanya.</p>
+								<div class="harga-beli d-flex row align-items-center justify-content-between">
+									<h4 class="col-8">Rp. 44.000.000</h4>
+									<button class="col-4">Beli</button>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="card-produk border-0">
+							<div class="badge bg-danger position-absolute m-2">
+								<h6>PROMO 30%</h6>
+							</div>
+							<div class="card-body">
+								<img src="img/artikel-2.jpeg" class="card-img-top" alt="Baterai"/>
+								<div class="divider"></div>
+								<h5>Baterai</h5>
+								<p>Produk baterai dengan kualitas terbaik bagus bisa tahan 20 tahun lamanya.</p>
+								<div class="harga-beli d-flex row align-items-center justify-content-between">
+									<h4 class="col-8">Rp. 74.000.000</h4>
+									<button class="col-4">Beli</button>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="card-produk border-0">
+							<div class="badge bg-danger position-absolute m-2">
+								<h6>PROMO 60%</h6>
+							</div>
+							<div class="card-body">
+								<img src="img/artikel-3.jpeg" class="card-img-top" alt="Panel Surya"/>
+								<div class="divider"></div>
+								<h5>Panel Surya</h5>
+								<p>Produk panel surya dengan kualitas terbaik bagus bisa tahan 20 tahun lamanya.</p>
+								<div class="harga-beli d-flex row align-items-center justify-content-between">
+									<h4 class="col-8">Rp. 20.000.000</h4>
+									<button class="col-4">Beli</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+					
+				</div>
+			</div>
+		</section>
+    
+
+    <!-- Team Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="section-header text-center title mb-5">
+                <h2 class="about-title">Tim Kami</h2>
+                <div class="title-divider"></div>
+                <p class="lead">Para ahli di balik kesuksesan Terra Harmonia</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card-about border-0">
+                        <img src="img/foto-formal-1.jpeg" class="card-img-top" alt="Team Member">
+                        <div class="card-body text-center">
+                            <h5 class="card-title mb-1">Nabath Nuur</h5>
+                            <p class="text-muted small">Founder & CEO</p>
+                            <div class="social-links">
+                                <a href="#" style="color: var(--primary-green);"><i class="fab fa-linkedin fa-2x"></i></a>
+                                <a href="#" style="color: var(--primary-green) ;" class="ms-2"><i class="fab fa-whatsapp fa-2x"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card-about border-0">
+                        <img src="img/foto-formal-2.jpeg" class="card-img-top" alt="Team Member">
+                        <div class="card-body text-center">
+                            <h5 class="card-title mb-1">Daffa Ramadhan</h5>
+                            <p class="text-muted small">Head of Engineering</p>
+                            <div class="social-links">
+                                <a href="#" style="color: var(--primary-green);"><i class="fab fa-linkedin fa-2x"></i></a>
+                                <a href="#" style="color: var(--primary-green);" class="ms-2"><i class="fab fa-whatsapp fa-2x"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card-about border-0">
+                        <img src="img/foto-formal-3.jpeg" class="card-img-top" alt="Team Member">
+                        <div class="card-body text-center">
+                            <h5 class="card-title mb-1">Syauqi Ahnaf</h5>
+                            <p class="text-muted small">Marketing Director</p>
+                            <div class="social-links">
+                                <a href="#" style="color: var(--primary-green);"><i class="fab fa-linkedin fa-2x"></i></a>
+                                <a href="#" style="color: var(--primary-green);" class="ms-2"><i class="fab fa-whatsapp fa-2x"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card-about border-0">
+                        <img src="img/foto-formal-4.jpeg" class="card-img-top" alt="Team Member">
+                        <div class="card-body text-center">
+                            <h5 class="card-title mb-1">Daffa Dwika</h5>
+                            <p class="text-muted small">Customer Service</p>
+                            <div class="social-links">
+                                <a href="#" style="color: var(--primary-green);"><i class="fab fa-linkedin fa-2x"></i></a>
+                                <a href="#" style="color: var(--primary-green);" class="ms-2"><i class="fab fa-whatsapp fa-2x"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-4"> <i class="fa-solid fa-seedling"></i> </i>TerraHarmonia</h5>
+                    <p>Penyedia layanan energi bersih dan terbarukan nomor 1 di Indonesia</p>
+                    <div class="social-icons mt-4">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-4">Produk</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Panel Surya</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Turbin Angin</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Baterai</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Dinamo</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Aksesoris</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-4">Tautan</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Berita Edukasi</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Layanan</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Marketplace</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Kontak</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Tentang Kami</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-4">Bantuan</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Pusat Bantuan</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Pertanyaan Umum</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Syarat Layanan</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Kebijakan Privasi</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Kebijakan Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-3 bg-secondary">
+            <div class="row align-items-center">
+                <p class="mb-3">&copy; 2023 Terra Hermonia. Semua hak dilindungi undang-undang.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

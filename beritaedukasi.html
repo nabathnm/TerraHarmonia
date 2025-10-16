@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terra Harmonia - Berita dan Edukasi</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+        rel="stylesheet"
+        />
+        <link
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        rel="stylesheet"
+        />
+    <link rel="stylesheet" href="css/beritaedukasi.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="img/terra.png" alt="Logo Terra Harmonia" width="35" height="auto" class="me-2">
+                <span class="fw-bold">Terra Harmonia</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="beritaedukasi.html">Berita dan Edukasi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="layanan.html">Layanan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="marketplace.html">Marketplace</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="kontak.html">Kontak</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tentang.html">Tentang Kami</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="hero-content">
+                        <h1>Berita dan Edukasi</h1>
+                        <p>Berita Seputar Energi Bersih dan Terbarukan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- News Carousel Section -->
+    <section class="news-section pt-3 bg-light">
+        <div class="container">
+            <h2 class="news-title">Berita Terkini</h2>
+			<div class="title-divider"></div>
+            <div class="carousel-container">
+                <button class="carousel-nav carousel-prev" onclick="slideNews(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="news-carousel" id="newsCarousel">
+                    <div class="news-card">
+                        <div class="news-image-1"></div>
+                        <div class="news-content">
+                            <div class="news-date">27 Januari 2025</div>
+                            <h3 class="news-card-title">Teknologi Hijau Terbaru</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan berkelanjutan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-image-2"></div>
+                        <div class="news-content">
+                            <div class="news-date">26 Januari 2025</div>
+                            <h3 class="news-card-title">Program Energi Bersih</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan berkelanjutan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-image-3"></div>
+                        <div class="news-content">
+                            <div class="news-date">25 Januari 2025</div>
+                            <h3 class="news-card-title">Inovasi Panel Surya</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan berkelanjutan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-image-4"></div>
+                        <div class="news-content">
+                            <div class="news-date">24 Januari 2025</div>
+                            <h3 class="news-card-title">Energi Angin Indonesia</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan berkelanjutan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-image-1"></div>
+                        <div class="news-content">
+                            <div class="news-date">23 Januari 2025</div>
+                            <h3 class="news-card-title">Smart Grid System</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan berkelanjutan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-image-2"></div>
+                        <div class="news-content">
+                            <div class="news-date">22 Januari 2025</div>
+                            <h3 class="news-card-title">Bioenergi Berkelanjutan</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan berkelanjutan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-nav carousel-next" onclick="slideNews(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section class="articles-section">
+        <div class="container">
+            <h2 class="news-title">Berita dan Edukasi</h2>
+			<div class="title-divider"></div>
+            <div class="row mb-5 mt-5">
+                <div class="col-md-4 mb-4">
+                    <div class="article-card">
+                        <img src="img/artikel-1.jpeg" alt="Artikel 1">
+                        <div class="news-content card-body">
+                            <h6 class="card-subtitle">27 Januari 2025</h6>
+                            <h3>Tips Energi Terbarukan</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="article-card">
+                        <img src="img/artikel-2.jpeg" alt="Artikel 2">
+                        <div class="news-content card-body">
+                            <h6 class="card-subtitle">25 Januari 2025</h6>
+                            <h3>Tips Hemat Energi di Rumah</h3>
+                            <p class="card-text">Panduan praktis untuk menghemat energi listrik di rumah dengan cara yang mudah dan efektif.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="article-card">
+                        <img src="img/artikel-3.jpeg" alt="Artikel 3">
+                        <div class="news-content card-body">
+                            <h6 class="card-subtitle">23 Januari 2025</h6>
+                            <h3>Solar Panel untuk Pemula</h3>
+                            <p class="card-text">Memahami dasar-dasar teknologi solar panel dan cara pemasangannya untuk rumah tangga.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mb-5">
+                <div class="col-md-4 mb-4">
+                    <div class="article-card">
+                        <img src="img/artikel-4.jpeg" alt="Artikel 1">
+                        <div class="news-content card-body">
+                            <h6 class="card-subtitle">27 Januari 2025</h6>
+                            <h3>Tips Energi Terbarukan</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="article-card">
+                        <img src="img/artikel-5.jpeg" alt="Artikel 2">
+                        <div class="news-content card-body">
+                            <h6 class="card-subtitle">25 Januari 2025</h6>
+                            <h3>Tips Hemat Energi di Rumah</h3>
+                            <p class="card-text">Panduan praktis untuk menghemat energi listrik di rumah dengan cara yang mudah dan efektif.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="article-card">
+                        <img src="img/artikel-6.jpeg" alt="Artikel 3">
+                        <div class="news-content card-body">
+                            <h6 class="card-subtitle">23 Januari 2025</h6>
+                            <h3>Solar Panel untuk Pemula</h3>
+                            <p class="card-text">Memahami dasar-dasar teknologi solar panel dan cara pemasangannya untuk rumah tangga.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mb-3">
+                <div class="col-md-4 mb-4">
+                    <div class="article-card">
+                        <img src="img/artikel-2.jpeg" alt="Artikel 1">
+                        <div class="news-content card-body">
+                            <h6 class="card-subtitle">27 Januari 2025</h6>
+                            <h3>Tips Energi Terbarukan</h3>
+                            <p class="card-text">Mengenal berbagai jenis energi terbarukan dan manfaatnya untuk lingkungan dan kehidupan.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="article-card">
+                        <img src="img/artikel-3.jpeg" alt="Artikel 2">
+                        <div class="news-content card-body">
+                            <h6 class="card-subtitle">25 Januari 2025</h6>
+                            <h3>Tips Hemat Energi di Rumah</h3>
+                            <p class="card-text">Panduan praktis untuk menghemat energi listrik di rumah dengan cara yang mudah dan efektif.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="article-card">
+                        <img src="img/artikel-1.jpeg" alt="Artikel 3">
+                        <div class="news-content card-body">
+                            <h6 class="card-subtitle">23 Januari 2025</h6>
+                            <h3>Solar Panel untuk Pemula</h3>
+                            <p class="card-text">Memahami dasar-dasar teknologi solar panel dan cara pemasangannya untuk rumah tangga.</p>
+                            <button>Baca Selengkapnya</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pagination -->
+            <nav aria-label="Page navigation">
+                <ul class="pagination">
+                    <li class="page-item"><a class="page-link" href="#">Previous</a></li>
+                    <li class="page-item"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item"><a class="page-link" href="#">Next</a></li>
+                </ul>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-4"> <i class="fa-solid fa-seedling"></i> </i>TerraHarmonia</h5>
+                    <p>Penyedia layanan energi bersih dan terbarukan nomor 1 di Indonesia</p>
+                    <div class="social-icons mt-4">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-4">Produk</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Panel Surya</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Turbin Angin</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Baterai</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Dinamo</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Aksesoris</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-4">Tautan</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Berita Edukasi</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Layanan</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Marketplace</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Kontak</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Tentang Kami</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-4">Bantuan</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Pusat Bantuan</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Pertanyaan Umum</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Syarat Layanan</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Kebijakan Privasi</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Kebijakan Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-3 bg-secondary">
+            <div class="row align-items-center">
+                <p class="mb-3">&copy; 2023 Terra Hermonia. Semua hak dilindungi undang-undang.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Eksternal Javascript -->
+    <script src="js/index.js"></script>
+</body>
+</html>
